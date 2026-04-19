@@ -1,0 +1,1 @@
+{"name":"testagent","version":"1.0.0","type":"module","main":"dist/index.js","scripts":{"build":"tsc"},"dependencies":{"commander":"^11.1.0"},"devDependencies":{"typescript":"^5.3.0"}}
